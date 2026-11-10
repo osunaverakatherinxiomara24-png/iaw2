@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Evidencias | Desarrollo Web</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #0f172a;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #334155;
+            --heading-color: #1e293b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            color: white;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .module-block {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .module-block h2 {
+            color: var(--heading-color);
+            font-size: 1.5rem;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .practice-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .practice-item a {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 16px;
+            background-color: #f1f5f9;
+            color: var(--secondary-color);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .practice-item a:hover {
+            background-color: var(--primary-color);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Portafolio de Evidencias</h1>
+        <p>Módulos: Construye e Implementa Aplicaciones Web</p>
+    </header>
+
+    <main class="container">
+        <!-- Bloque 1: Construye Aplicaciones Web -->
+        <section class="module-block">
+            <h2>Construye Aplicaciones Web</h2>
+            <ul class="practice-list">
+                <li class="practice-item">
+                    <a href="practica1.html">
+                        <span>Práctica 1</span>
+                        <i>&rarr;</i>
+                    </a>
+                </li>
+                <li class="practice-item">
+                    <a href="imagen.html">
+                        <span>Práctica Imagen</span>
+                        <i>&rarr;</i>
+                    </a>
+                </li>
+                <li class="practice-item">
+                    <a href="practica2.html">
+                        <span>Práctica 2</span>
+                        <i>&rarr;</i>
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Bloque 2: Implementa Aplicaciones Web -->
+        <section class="module-block">
+            <h2>Implementa Aplicaciones Web</h2>
+            <ul class="practice-list">
+                <li class="practice-item">
+                    <a href="implementa1.html">
+                        <span>Práctica Implementación 1</span>
+                        <i>&rarr;</i>
+                    </a>
+                </li>
+                <li class="practice-item">
+                    <a href="servidor.html">
+                        <span>Configuración de Servidor</span>
+                        <i>&rarr;</i>
+                    </a>
+                </li>
+                <li class="practice-item">
+                    <a href="despliegue.html">
+                        <span>Proyecto de Despliegue</span>
+                        <i>&rarr;</i>
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Portafolio de Evidencias - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
