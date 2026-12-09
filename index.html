@@ -21,20 +21,20 @@
     </script>
     <style>
         body {
-            background-color: #fff1f6;
+            background-color: #fff0f5;
             color: #462824;
         }
     </style>
 </head>
 <body class="min-h-screen antialiased selection:bg-rose-500 selection:text-white">
 
-    <!-- CONTENEDOR GENERAL: TRABAJOS A LA IZQUIERDA, INFORMACIÓN A LA DERECHA -->
+    <!-- CONTENEDOR PRINCIPAL: TRABAJOS A LA IZQUIERDA, PERFIL A LA DERECHA -->
     <div class="max-w-7xl mx-auto px-4 sm:px-8 py-8 lg:py-10 flex flex-col-reverse lg:flex-row gap-8 items-start">
 
-        <!-- COLUMNA IZQUIERDA: TRABAJOS Y PRÁCTICAS -->
+        <!-- IZQUIERDA: TRABAJOS Y PRÁCTICAS -->
         <main class="flex-1 w-full">
 
-            <!-- Encabezado de sección y buscador -->
+            <!-- Encabezado y buscador -->
             <div class="bg-[#fff7f9] border border-rose-200 rounded-2xl p-6 mb-7 shadow-sm">
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
                     <div>
@@ -52,12 +52,12 @@
                     <div class="relative w-full md:w-72 shrink-0">
                         <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-[#94645a] text-xs"></i>
                         <input type="text" id="buscador" onkeyup="filtrarTrabajos()" placeholder="Buscar práctica o ruta..."
-                               class="w-full pl-9 pr-4 py-2.5 bg-[#fff1f6] border border-rose-200 rounded-xl text-xs text-[#462824] placeholder-[#a3786f] focus:outline-none focus:border-rose-400 focus:ring-2 focus:ring-rose-300/30 transition">
+                               class="w-full pl-9 pr-4 py-2.5 bg-[#fff0f5] border border-rose-200 rounded-xl text-xs text-[#462824] placeholder-[#a3786f] focus:outline-none focus:border-rose-400 focus:ring-2 focus:ring-rose-300/30 transition">
                     </div>
                 </div>
             </div>
 
-            <!-- Lista de trabajos acomodados en dos columnas -->
+            <!-- Cuadrícula de prácticas -->
             <div id="trabajos" class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
 
                 <!-- Actividad 7 -->
@@ -179,7 +179,7 @@
 
             </div>
 
-            <!-- Apartado Parcial 3 -->
+            <!-- Parcial 3 -->
             <section id="parcial-3" class="bg-[#fff7f9] border border-rose-200 rounded-2xl p-6 shadow-sm">
                 <div class="flex items-center justify-between gap-3">
                     <div>
@@ -195,7 +195,7 @@
 
         </main>
 
-        <!-- COLUMNA DERECHA: INFORMACIÓN DEL PERFIL -->
+        <!-- DERECHA: INFORMACIÓN DEL PERFIL -->
         <aside class="w-full lg:w-80 xl:w-96 shrink-0 lg:sticky lg:top-8 bg-[#fff7f9] border border-rose-200 rounded-2xl p-6 sm:p-7 shadow-sm">
             <div class="flex items-center justify-between mb-6">
                 <span class="text-xs font-bold uppercase tracking-widest text-[#94645a]">Ficha del Perfil</span>
