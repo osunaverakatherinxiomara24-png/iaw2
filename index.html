@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio Digital | OSUNA VERA KATHERIN XIOMARA</title>
+    <title>Portafolio Web | OSUNA VERA KATHERIN XIOMARA</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -21,288 +21,250 @@
     </script>
     <style>
         body {
-            background-color: #fdf6f8;
-            color: #3b2622;
+            background-color: #fff2f6;
+            color: #462824;
         }
     </style>
 </head>
-<body class="min-h-screen flex flex-col lg:flex-row antialiased selection:bg-rose-400 selection:text-white">
+<body class="min-h-screen flex flex-col antialiased selection:bg-rose-500 selection:text-white">
 
-    <!-- BARRA LATERAL FIJA (PERFIL Y NAVEGACIÓN) -->
-    <aside class="w-full lg:w-80 xl:w-96 bg-[#fffafb] border-b lg:border-b-0 lg:border-r border-rose-200/80 lg:min-h-screen lg:sticky lg:top-0 flex flex-col justify-between p-6 sm:p-8">
-        <div>
-            <!-- Identificador Superior -->
-            <div class="flex items-center justify-between mb-8">
-                <div class="flex items-center gap-2.5">
-                    <span class="w-8 h-8 rounded-lg bg-[#5c3a31] text-rose-100 flex items-center justify-center font-mono text-xs font-bold">
+    <!-- ENCABEZADO SUPERIOR Y FICHA DE PERFIL -->
+    <header class="bg-[#fff7f9] border-b border-rose-200">
+        <div class="max-w-6xl mx-auto px-6 py-8">
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-6 border-b border-rose-200/70">
+                <div class="flex items-center gap-3">
+                    <span class="w-9 h-9 rounded-xl bg-[#693d33] text-rose-100 flex items-center justify-center font-mono text-xs font-bold">
                         KX
                     </span>
-                    <span class="text-xs font-bold uppercase tracking-widest text-[#8c675d]">Portafolio Web</span>
-                </div>
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-rose-100/80 text-[#6e3b46] border border-rose-200">
-                    <span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>
-                    En línea
-                </span>
-            </div>
-
-            <!-- Ficha de la Estudiante -->
-            <div class="mb-8">
-                <div class="w-20 h-20 rounded-2xl bg-rose-100 border border-rose-200 overflow-hidden mb-4 shadow-sm">
-                    <img src="https://placehold.co/200x200/5c3a31/fbcfe8?text=KXO"
-                         alt="OSUNA VERA KATHERIN XIOMARA"
-                         class="w-full h-full object-cover">
-                </div>
-                <p class="text-xs font-semibold text-rose-600 uppercase tracking-wider mb-1">
-                    Técnico en Programación
-                </p>
-                <h1 class="text-2xl font-extrabold text-[#3b2622] leading-tight mb-3">
-                    OSUNA VERA KATHERIN XIOMARA
-                </h1>
-                <p class="text-xs text-[#6e5049] leading-relaxed">
-                    Espacio personal donde reúno mis ejercicios de clase, propuestas visuales y desarrollos en la web elaborados durante el curso.
-                </p>
-            </div>
-
-            <!-- Datos Académicos en Lista Vertical -->
-            <div class="space-y-2.5 border-y border-rose-100 py-5 mb-6 text-xs">
-                <div class="flex items-center justify-between">
-                    <span class="text-[#8c675d] font-medium">No. de Control</span>
-                    <span class="font-mono font-semibold text-[#4a2e27] bg-rose-100/70 px-2 py-0.5 rounded">24302061560918</span>
-                </div>
-                <div class="flex items-center justify-between">
-                    <span class="text-[#8c675d] font-medium">Semestre / Grupo</span>
-                    <span class="font-semibold text-[#4a2e27]">5° Semestre • 5CPM</span>
-                </div>
-                <div class="flex items-center justify-between">
-                    <span class="text-[#8c675d] font-medium">Módulo</span>
-                    <span class="font-semibold text-[#4a2e27]">Módulo Profesional IV</span>
-                </div>
-                <div class="flex items-center justify-between">
-                    <span class="text-[#8c675d] font-medium">Área de Estudio</span>
-                    <span class="font-semibold text-[#4a2e27]">Aplicaciones Web</span>
-                </div>
-            </div>
-
-            <!-- Navegación Rápida de Secciones -->
-            <nav class="space-y-1.5">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-[#8c675d] px-3 mb-2">Apartados</p>
-                <a href="#submodulo-1" class="flex items-center justify-between px-3 py-2.5 rounded-xl text-xs font-semibold bg-[#5c3a31] text-rose-50 transition">
-                    <span><i class="fa-solid fa-folder-open mr-2 text-rose-300"></i>Construye Aplicaciones Web</span>
-                    <span class="font-mono text-[10px] bg-white/15 px-1.5 py-0.5 rounded">5</span>
-                </a>
-                <a href="#parcial-3" class="flex items-center justify-between px-3 py-2.5 rounded-xl text-xs font-semibold text-[#6e5049] hover:bg-rose-100/70 transition">
-                    <span><i class="fa-solid fa-layer-group mr-2 text-rose-400"></i>Parcial 3 Construye Web</span>
-                    <span class="font-mono text-[10px] text-[#8c675d]">Sub 2</span>
-                </a>
-            </nav>
-        </div>
-
-        <!-- Pie Lateral -->
-        <div class="pt-6 mt-6 border-t border-rose-100 flex items-center justify-between text-[11px] text-[#8c675d]">
-            <span>Ciclo Escolar 2026</span>
-            <span class="font-mono">GitHub Pages</span>
-        </div>
-    </aside>
-
-    <!-- CONTENIDO PRINCIPAL -->
-    <main class="flex-1 p-6 sm:p-10 lg:p-12 max-w-5xl">
-
-        <!-- Barra Superior de Búsqueda y Filtro -->
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-8 border-b border-rose-200/80 mb-10">
-            <div>
-                <h2 class="text-xl sm:text-2xl font-extrabold text-[#3b2622] tracking-tight">Evidencias del Curso</h2>
-                <p class="text-xs text-[#6e5049] mt-0.5">Elige una actividad del listado para revisarla directamente en otra pestaña.</p>
-            </div>
-            <div class="relative w-full sm:w-72">
-                <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-[#8c675d] text-xs"></i>
-                <input type="text" id="buscador" onkeyup="filtrarLista()" placeholder="Buscar por nombre o ruta..."
-                       class="w-full pl-9 pr-4 py-2.5 bg-[#fffafb] border border-rose-200 rounded-xl text-xs text-[#3b2622] placeholder-[#9c7a72] focus:outline-none focus:border-rose-400 focus:ring-2 focus:ring-rose-300/30 transition">
-            </div>
-        </div>
-
-        <!-- SECCIÓN 1: CONSTRUYE APLICACIONES WEB (SUBMÓDULO 1) -->
-        <section id="submodulo-1" class="mb-14">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
-                <div class="flex items-center gap-3">
-                    <span class="px-2.5 py-1 rounded-md text-xs font-bold bg-[#5c3a31] text-rose-100">Submódulo 1</span>
-                    <h3 class="text-lg font-extrabold text-[#3b2622]">Construye Aplicaciones Web</h3>
-                </div>
-                <span class="text-xs text-[#8c675d] font-mono">HTML5 • CSS3 • Tailwind • JS</span>
-            </div>
-
-            <!-- Lista Estructurada tipo Filas -->
-            <div class="bg-[#fffafb] border border-rose-200/80 rounded-2xl divide-y divide-rose-100 shadow-sm overflow-hidden" id="lista-practicas">
-
-                <!-- Actividad 8 -->
-                <div class="item-practica p-5 hover:bg-rose-50/70 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4" data-search="actividad 8 formularios y respuestas act8/doc.html html5 css3 js dom">
-                    <div class="flex items-start gap-4">
-                        <div class="w-10 h-10 rounded-xl bg-rose-100 text-[#6e3b46] border border-rose-200 flex items-center justify-center font-mono text-xs font-bold shrink-0">
-                            08
-                        </div>
-                        <div>
-                            <div class="flex flex-wrap items-center gap-2">
-                                <h4 class="text-sm font-bold text-[#3b2622]">Actividad 8: Formularios y Respuestas</h4>
-                                <span class="text-[11px] font-mono text-[#7c5850] bg-rose-100/70 px-2 py-0.5 rounded">act8/doc.html</span>
-                            </div>
-                            <p class="text-xs text-[#6e5049] mt-1">
-                                Trabajo enfocado en dar dinamismo a una página web, capturar datos de formularios y modificar elementos visibles al interactuar.
-                            </p>
-                            <div class="flex flex-wrap gap-1.5 mt-2">
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100/80 text-[#5c3a31]">HTML5</span>
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100/80 text-[#5c3a31]">CSS3</span>
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100/80 text-[#5c3a31]">JS / DOM</span>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="act8/doc.html" target="_blank" class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-[#5c3a31] hover:bg-rose-600 text-rose-50 text-xs font-semibold transition">
-                        <span>Abrir práctica</span>
-                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                    </a>
-                </div>
-
-                <!-- Actividad 9 -->
-                <div class="item-practica p-5 hover:bg-rose-50/70 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4" data-search="actividad 9 componentes y acciones act9/actividad9.html html5 tailwind eventos js">
-                    <div class="flex items-start gap-4">
-                        <div class="w-10 h-10 rounded-xl bg-rose-100 text-[#6e3b46] border border-rose-200 flex items-center justify-center font-mono text-xs font-bold shrink-0">
-                            09
-                        </div>
-                        <div>
-                            <div class="flex flex-wrap items-center gap-2">
-                                <h4 class="text-sm font-bold text-[#3b2622]">Actividad 9: Componentes y Acciones</h4>
-                                <span class="text-[11px] font-mono text-[#7c5850] bg-rose-100/70 px-2 py-0.5 rounded">act9/actividad9.html</span>
-                            </div>
-                            <p class="text-xs text-[#6e5049] mt-1">
-                                Diseño de secciones visuales con estilo adaptable, botones con respuesta programada y actualización ágil de información.
-                            </p>
-                            <div class="flex flex-wrap gap-1.5 mt-2">
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100/80 text-[#5c3a31]">HTML5</span>
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100/80 text-[#5c3a31]">Tailwind</span>
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100/80 text-[#5c3a31]">Eventos JS</span>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="act9/actividad9.html" target="_blank" class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-[#5c3a31] hover:bg-rose-600 text-rose-50 text-xs font-semibold transition">
-                        <span>Abrir práctica</span>
-                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                    </a>
-                </div>
-
-                <!-- Actividad 7 -->
-                <div class="item-practica p-5 bg-rose-50/40 hover:bg-rose-50/80 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4" data-search="actividad 7 distribucion y diseno act7.html css grid">
-                    <div class="flex items-start gap-4">
-                        <div class="w-10 h-10 rounded-xl bg-stone-100 text-[#6e5049] border border-stone-200 flex items-center justify-center font-mono text-xs font-bold shrink-0">
-                            07
-                        </div>
-                        <div>
-                            <div class="flex flex-wrap items-center gap-2">
-                                <h4 class="text-sm font-bold text-[#4a2e27]">Actividad 7: Distribución y Diseño</h4>
-                                <span class="text-[11px] font-mono text-[#7c5850] bg-white border border-rose-200 px-2 py-0.5 rounded">act7.html</span>
-                                <span class="text-[10px] font-semibold px-2 py-0.5 rounded bg-amber-100/80 text-[#6b4423] border border-amber-200">Archivo</span>
-                            </div>
-                            <p class="text-xs text-[#6e5049] mt-1">
-                                Composición visual de bloques y alineación de contenidos para lograr una vista ordenada en distintos tamaños de pantalla.
-                            </p>
-                            <div class="flex flex-wrap gap-1.5 mt-2">
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-white border border-rose-200 text-[#6e5049]">CSS Grid</span>
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-white border border-rose-200 text-[#6e5049]">Flexbox</span>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="act7.html" class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-white hover:bg-rose-100/60 text-[#4a2e27] border border-rose-300 text-xs font-semibold transition">
-                        <i class="fa-solid fa-folder-open text-[10px]"></i>
-                        <span>Ver Archivo</span>
-                    </a>
-                </div>
-
-                <!-- Actividad 10 -->
-                <div class="item-practica p-5 hover:bg-rose-50/70 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4" data-search="actividad 10 proyecto de modulo act10/act10.html html5 css3 js">
-                    <div class="flex items-start gap-4">
-                        <div class="w-10 h-10 rounded-xl bg-rose-100 text-[#6e3b46] border border-rose-200 flex items-center justify-center font-mono text-xs font-bold shrink-0">
-                            10
-                        </div>
-                        <div>
-                            <div class="flex flex-wrap items-center gap-2">
-                                <h4 class="text-sm font-bold text-[#3b2622]">Actividad 10: Proyecto de Módulo</h4>
-                                <span class="text-[11px] font-mono text-[#7c5850] bg-rose-100/70 px-2 py-0.5 rounded">Act10/Act10.html</span>
-                            </div>
-                            <p class="text-xs text-[#6e5049] mt-1">
-                                Entrega práctica que combina estructura semántica, presentación estética y lógica de funcionamiento en el navegador.
-                            </p>
-                            <div class="flex flex-wrap gap-1.5 mt-2">
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100/80 text-[#5c3a31]">HTML5</span>
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100/80 text-[#5c3a31]">CSS3</span>
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100/80 text-[#5c3a31]">JS</span>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="Act10/Act10.html" target="_blank" class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-[#5c3a31] hover:bg-rose-600 text-rose-50 text-xs font-semibold transition">
-                        <span>Abrir práctica</span>
-                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                    </a>
-                </div>
-
-                <!-- Caso Código -->
-                <div class="item-practica p-5 hover:bg-rose-50/70 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4" data-search="caso codigo resolucion practica caso_codigo/index.html html5 css3">
-                    <div class="flex items-start gap-4">
-                        <div class="w-10 h-10 rounded-xl bg-rose-100 text-[#6e3b46] border border-rose-200 flex items-center justify-center font-mono text-xs font-bold shrink-0">
-                            CC
-                        </div>
-                        <div>
-                            <div class="flex flex-wrap items-center gap-2">
-                                <h4 class="text-sm font-bold text-[#3b2622]">Caso Código: Resolución Práctica</h4>
-                                <span class="text-[11px] font-mono text-[#7c5850] bg-rose-100/70 px-2 py-0.5 rounded">caso_codigo/index.html</span>
-                            </div>
-                            <p class="text-xs text-[#6e5049] mt-1">
-                                Solución escrita en código para un escenario propuesto, cuidando la claridad de la estructura y el estilo visual.
-                            </p>
-                            <div class="flex flex-wrap gap-1.5 mt-2">
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100/80 text-[#5c3a31]">HTML5</span>
-                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100/80 text-[#5c3a31]">CSS3</span>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="caso_codigo/index.html" target="_blank" class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-[#5c3a31] hover:bg-rose-600 text-rose-50 text-xs font-semibold transition">
-                        <span>Abrir práctica</span>
-                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-                    </a>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- SECCIÓN 2: PARCIAL 3 CONSTRUYE APLICACIONES WEB -->
-        <section id="parcial-3" class="mb-12">
-            <div class="bg-[#fffafb] border border-rose-200/80 rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <div class="flex items-center gap-3.5">
-                    <div class="w-10 h-10 rounded-xl bg-[#5c3a31] text-rose-100 flex items-center justify-center">
-                        <i class="fa-solid fa-code-branch text-sm"></i>
-                    </div>
                     <div>
-                        <div class="flex items-center gap-2">
-                            <h3 class="text-base font-extrabold text-[#3b2622]">Parcial 3 Construye Aplicaciones Web</h3>
-                            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-rose-100/80 text-[#6e3b46]">Submódulo 2</span>
-                        </div>
-                        <p class="text-xs text-[#6e5049] mt-0.5">Espacio listo para agregar las siguientes prácticas correspondientes a esta etapa.</p>
+                        <p class="text-[11px] font-bold uppercase tracking-widest text-[#94645a]">Módulo Profesional IV</p>
+                        <p class="text-xs font-semibold text-[#693d33]">Construye Aplicaciones Web</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2">
+                    <a href="#practicas" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#693d33] text-rose-50 hover:bg-rose-600 transition">
+                        Prácticas (5)
+                    </a>
+                    <a href="#tercer-parcial" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-rose-100 text-[#542f27] border border-rose-200 hover:bg-rose-200/70 transition">
+                        Parcial 3
+                    </a>
+                </div>
+            </div>
+
+            <!-- Información principal en dos columnas -->
+            <div class="pt-7 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <div class="lg:col-span-7 flex flex-col sm:flex-row items-start sm:items-center gap-5">
+                    <img src="https://placehold.co/180x180/693d33/fbcfe8?text=KX"
+                         alt="OSUNA VERA KATHERIN XIOMARA"
+                         class="w-20 h-20 rounded-2xl border border-rose-200 object-cover shrink-0 shadow-sm">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-rose-200/70 text-[#7a2e43] mb-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>
+                            Portafolio Activo • 2026
+                        </span>
+                        <h1 class="text-2xl sm:text-3xl font-extrabold text-[#462824] tracking-tight">
+                            OSUNA VERA KATHERIN XIOMARA
+                        </h1>
+                        <p class="text-xs sm:text-sm text-[#734d45] mt-1.5 leading-relaxed">
+                            Colección organizada de entregas prácticas, interfaces interactivas y ejercicios de programación web desarrollados en clase.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tarjetas compactas de datos académicos -->
+                <div class="lg:col-span-5 grid grid-cols-2 gap-3 text-xs">
+                    <div class="bg-[#fff2f6] border border-rose-200/80 rounded-xl p-3.5">
+                        <p class="text-[11px] text-[#94645a] font-medium">No. de Control</p>
+                        <p class="font-mono font-bold text-[#462824] mt-0.5">24302061560918</p>
+                    </div>
+                    <div class="bg-[#fff2f6] border border-rose-200/80 rounded-xl p-3.5">
+                        <p class="text-[11px] text-[#94645a] font-medium">Semestre y Grupo</p>
+                        <p class="font-bold text-[#462824] mt-0.5">5° Semestre • 5CPM</p>
+                    </div>
+                    <div class="bg-[#fff2f6] border border-rose-200/80 rounded-xl p-3.5">
+                        <p class="text-[11px] text-[#94645a] font-medium">Carrera</p>
+                        <p class="font-bold text-[#462824] mt-0.5">Programación</p>
+                    </div>
+                    <div class="bg-[#fff2f6] border border-rose-200/80 rounded-xl p-3.5">
+                        <p class="text-[11px] text-[#94645a] font-medium">Submódulo</p>
+                        <p class="font-bold text-[#462824] mt-0.5">Submódulo 1</p>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </header>
 
-        <!-- PIE DE PÁGINA -->
-        <footer class="pt-6 border-t border-rose-200/80 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#8c675d]">
-            <span>© 2026 • OSUNA VERA KATHERIN XIOMARA (24302061560918)</span>
-            <span>Portafolio de Evidencias Web</span>
-        </footer>
+    <!-- CONTENIDO PRINCIPAL EN CUADRÍCULA -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-6 py-10">
+
+        <!-- Barra de búsqueda -->
+        <div id="practicas" class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+                <h2 class="text-xl sm:text-2xl font-extrabold text-[#462824]">Prácticas y Evidencias</h2>
+                <p class="text-xs text-[#734d45] mt-1">Cada tarjeta abre la actividad correspondiente en una pestaña nueva.</p>
+            </div>
+            <div class="relative w-full md:w-80">
+                <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-[#94645a] text-xs"></i>
+                <input type="text" id="buscador" onkeyup="filtrarTarjetas()" placeholder="Filtrar por práctica, tema o ruta..."
+                       class="w-full pl-9 pr-4 py-2.5 bg-[#fff7f9] border border-rose-200 rounded-xl text-xs text-[#462824] placeholder-[#a3786f] focus:outline-none focus:border-rose-400 focus:ring-2 focus:ring-rose-300/30 transition">
+            </div>
+        </div>
+
+        <!-- Cuadrícula de tarjetas (acomodo distinto al de Mario) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-12" id="grid-practicas">
+
+            <!-- Actividad 9 -->
+            <article class="tarjeta-practica bg-[#fff7f9] border border-rose-200 rounded-2xl p-5 flex flex-col justify-between shadow-sm hover:border-rose-400 transition" data-search="actividad 9 componentes y acciones act9/actividad9.html html5 tailwind eventos js">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span class="px-2.5 py-1 rounded-lg bg-[#693d33] text-rose-100 font-mono text-xs font-bold">ACT 09</span>
+                        <span class="text-[11px] font-mono text-[#85584e] bg-rose-100 px-2 py-0.5 rounded">act9/actividad9.html</span>
+                    </div>
+                    <h3 class="text-base font-extrabold text-[#462824]">Componentes y Acciones</h3>
+                    <p class="text-xs text-[#734d45] mt-1.5 leading-relaxed">
+                        Diseño de secciones visuales con estilo adaptable, botones con respuesta programada y actualización ágil de información.
+                    </p>
+                </div>
+                <div class="pt-4 mt-4 border-t border-rose-200/70 flex items-center justify-between gap-2">
+                    <div class="flex flex-wrap gap-1">
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100 text-[#542f27]">HTML5</span>
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100 text-[#542f27]">Tailwind</span>
+                    </div>
+                    <a href="act9/actividad9.html" target="_blank" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#693d33] hover:bg-rose-600 text-rose-50 text-xs font-semibold transition">
+                        <span>Abrir</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Actividad 7 -->
+            <article class="tarjeta-practica bg-[#fff7f9] border border-rose-200 rounded-2xl p-5 flex flex-col justify-between shadow-sm hover:border-rose-400 transition" data-search="actividad 7 distribucion y diseno act7.html css grid flexbox">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span class="px-2.5 py-1 rounded-lg bg-rose-200/80 text-[#693d33] font-mono text-xs font-bold">ACT 07</span>
+                        <span class="text-[11px] font-mono text-[#85584e] bg-rose-100 px-2 py-0.5 rounded">act7.html</span>
+                    </div>
+                    <h3 class="text-base font-extrabold text-[#462824]">Distribución y Diseño</h3>
+                    <p class="text-xs text-[#734d45] mt-1.5 leading-relaxed">
+                        Composición visual de bloques y alineación de contenidos para lograr una vista ordenada en distintos tamaños de pantalla.
+                    </p>
+                </div>
+                <div class="pt-4 mt-4 border-t border-rose-200/70 flex items-center justify-between gap-2">
+                    <div class="flex flex-wrap gap-1">
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100 text-[#542f27]">CSS Grid</span>
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100 text-[#542f27]">Flexbox</span>
+                    </div>
+                    <a href="act7.html" target="_blank" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-rose-100 text-[#542f27] border border-rose-300 text-xs font-semibold transition">
+                        <span>Ver</span>
+                        <i class="fa-solid fa-folder-open text-[10px]"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Actividad 8 -->
+            <article class="tarjeta-practica bg-[#fff7f9] border border-rose-200 rounded-2xl p-5 flex flex-col justify-between shadow-sm hover:border-rose-400 transition" data-search="actividad 8 formularios y respuestas act8/doc.html html5 css3 js dom">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span class="px-2.5 py-1 rounded-lg bg-[#693d33] text-rose-100 font-mono text-xs font-bold">ACT 08</span>
+                        <span class="text-[11px] font-mono text-[#85584e] bg-rose-100 px-2 py-0.5 rounded">act8/doc.html</span>
+                    </div>
+                    <h3 class="text-base font-extrabold text-[#462824]">Formularios y Respuestas</h3>
+                    <p class="text-xs text-[#734d45] mt-1.5 leading-relaxed">
+                        Trabajo enfocado en dar dinamismo a una página web, capturar datos de formularios y modificar elementos visibles al interactuar.
+                    </p>
+                </div>
+                <div class="pt-4 mt-4 border-t border-rose-200/70 flex items-center justify-between gap-2">
+                    <div class="flex flex-wrap gap-1">
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100 text-[#542f27]">HTML5</span>
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100 text-[#542f27]">JS / DOM</span>
+                    </div>
+                    <a href="act8/doc.html" target="_blank" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#693d33] hover:bg-rose-600 text-rose-50 text-xs font-semibold transition">
+                        <span>Abrir</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Caso Código -->
+            <article class="tarjeta-practica bg-[#fff7f9] border border-rose-200 rounded-2xl p-5 flex flex-col justify-between shadow-sm hover:border-rose-400 transition" data-search="caso codigo resolucion practica caso_codigo/index.html html5 css3">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span class="px-2.5 py-1 rounded-lg bg-[#693d33] text-rose-100 font-mono text-xs font-bold">CASO</span>
+                        <span class="text-[11px] font-mono text-[#85584e] bg-rose-100 px-2 py-0.5 rounded">caso_codigo/index.html</span>
+                    </div>
+                    <h3 class="text-base font-extrabold text-[#462824]">Resolución Práctica</h3>
+                    <p class="text-xs text-[#734d45] mt-1.5 leading-relaxed">
+                        Solución escrita en código para un escenario propuesto, cuidando la claridad de la estructura y el estilo visual.
+                    </p>
+                </div>
+                <div class="pt-4 mt-4 border-t border-rose-200/70 flex items-center justify-between gap-2">
+                    <div class="flex flex-wrap gap-1">
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100 text-[#542f27]">HTML5</span>
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100 text-[#542f27]">CSS3</span>
+                    </div>
+                    <a href="caso_codigo/index.html" target="_blank" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#693d33] hover:bg-rose-600 text-rose-50 text-xs font-semibold transition">
+                        <span>Abrir</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Actividad 10 -->
+            <article class="tarjeta-practica bg-[#fff7f9] border border-rose-200 rounded-2xl p-5 flex flex-col justify-between shadow-sm hover:border-rose-400 transition md:col-span-2 lg:col-span-2" data-search="actividad 10 proyecto de modulo act10/act10.html html5 css3 js">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-3">
+                        <span class="px-2.5 py-1 rounded-lg bg-[#693d33] text-rose-100 font-mono text-xs font-bold">ACT 10</span>
+                        <span class="text-[11px] font-mono text-[#85584e] bg-rose-100 px-2 py-0.5 rounded">Act10/Act10.html</span>
+                    </div>
+                    <h3 class="text-base font-extrabold text-[#462824]">Proyecto de Módulo</h3>
+                    <p class="text-xs text-[#734d45] mt-1.5 leading-relaxed">
+                        Entrega práctica que combina estructura semántica, presentación estética y lógica de funcionamiento en el navegador.
+                    </p>
+                </div>
+                <div class="pt-4 mt-4 border-t border-rose-200/70 flex items-center justify-between gap-2">
+                    <div class="flex flex-wrap gap-1">
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100 text-[#542f27]">HTML5</span>
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100 text-[#542f27]">CSS3</span>
+                        <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-rose-100 text-[#542f27]">JS</span>
+                    </div>
+                    <a href="Act10/Act10.html" target="_blank" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#693d33] hover:bg-rose-600 text-rose-50 text-xs font-semibold transition">
+                        <span>Abrir práctica</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- SECCIÓN PARCIAL 3 -->
+        <section id="tercer-parcial" class="bg-[#fff7f9] border border-rose-200 rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+                <div class="flex items-center gap-2">
+                    <span class="text-xs font-bold px-2.5 py-0.5 rounded bg-rose-200/80 text-[#693d33]">Submódulo 2</span>
+                    <h3 class="text-base font-extrabold text-[#462824]">Parcial 3 Construye Aplicaciones Web</h3>
+                </div>
+                <p class="text-xs text-[#734d45] mt-1">Espacio listo para agregar las siguientes prácticas correspondientes a esta etapa.</p>
+            </div>
+        </section>
 
     </main>
 
+    <!-- PIE DE PÁGINA -->
+    <footer class="bg-[#fff7f9] border-t border-rose-200">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#94645a]">
+            <span>© 2026 • OSUNA VERA KATHERIN XIOMARA (24302061560918)</span>
+            <span>5° Semestre • 5CPM</span>
+        </div>
+    </footer>
+
     <script>
-        function filtrarLista() {
+        function filtrarTarjetas() {
             const texto = document.getElementById('buscador').value.toLowerCase();
-            const items = document.querySelectorAll('.item-practica');
-            items.forEach(item => {
-                const contenido = item.getAttribute('data-search') + ' ' + item.innerText.toLowerCase();
-                item.style.display = contenido.includes(texto) ? '' : 'none';
+            const tarjetas = document.querySelectorAll('.tarjeta-practica');
+            tarjetas.forEach(tarjeta => {
+                const contenido = tarjeta.getAttribute('data-search') + ' ' + tarjeta.innerText.toLowerCase();
+                tarjeta.style.display = contenido.includes(texto) ? '' : 'none';
             });
         }
     </script>
